@@ -1,6 +1,6 @@
 I got tired of all the bright white light in my face while trying to read the dark red text in the status window. I literally had to cover my eyes to read the errors.
 
-1. Place [this theme file](https://raw.githubusercontent.com/jhogsett/linkit/master/Arduino/theme.txt)
+1. Download and place [this theme file](https://raw.githubusercontent.com/jhogsett/linkit/master/Arduino/theme.txt)
 
         in: /Applications/Arduino.app/Contents/Java/lib/theme (Mac OS)
 
