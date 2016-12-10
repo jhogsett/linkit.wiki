@@ -6,3 +6,19 @@ We needed to fix two Linkits and only one had the original OpenWrt one it (the o
 
 You only need the bootloader if you intend to program the Arduino via the direct USB connection. Typically the Arudino IDE shows the board via IP address in the Port menu and you can program it over WiFi.
 
+----
+
+I found the .hex file needed here:
+
+/Users/jerryhogsett/Library/Arduino15/packages/LinkIt/hardware/avr/0.1.7/bootloaders/caterina
+/Caterina-smart7688.hex
+
+----
+
+I wrote this script to quickly reflash the bootloader in OpenWrt when I need it:
+
+```bash
+!/bin/sh
+
+avrdude -p m32u4 -c linuxgpio -v -e -U flash:w:Caterina-smart7688.hex -U lock:w:0x0f:m 
+```
