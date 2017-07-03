@@ -7,3 +7,5 @@ I got tired of all the bright white light in my face while trying to read the da
 1. Swap dark.xml and default.xml 
 
         in: /Applications/Arduino.app/Contents/Java/lib/theme/syntax (Mac OS)
+
+1. Close and reopen the IDE
